@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>هوم‌کر+ — مراقبت در منزل</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="hdr">
+    <div class="container row">
+      <div class="brand float-slow">
+        <img src="assets/logo.svg" alt="لوگوی هوم‌کر+" class="logo" />
+        <div class="brand-name">
+          <span class="b1">هوم</span><span class="b2">کر</span><span class="bplus">+</span>
+        </div>
+      </div>
+      <a class="call-inline pulse" href="tel:09381742510">۰۹۳۸۱۷۴۲۵۱۰</a>
+    </div>
+  </header>
+
+  <!-- Stats (live counters) -->
+  <div class="stats glass">
+    <div class="container stats-wrap" role="list">
+      <div class="stat wobble" role="listitem"><b class="count" data-target="500" data-suffix="+">0</b><span>درمان موفق</span></div>
+      <div class="stat wobble" role="listitem"><b class="count" data-target="10" data-suffix="+ سال">0</b><span>تجربه</span></div>
+      <div class="stat wobble" role="listitem"><b class="count" data-target="100" data-suffix="+">0</b><span>اعزام پزشک موفق</span></div>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-card">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1584516161046-5f8f6d3b84f1?q=80&w=1600&auto=format&fit=crop" alt="پرستار در حال تزریق به سالمند" onerror="this.style.opacity='0.6'">
+        <div class="hero-glass">
+          <h1>مراقبت در سطح بیمارستان، در خانهٔ شما</h1>
+          <p>تزریقات، سرم‌تراپی، پانسمان، نمونه‌گیری و اعزام پزشک—با تیم حرفه‌ای و سریع.</p>
+          <a class="cta" href="tel:09381742510">درخواست تماس</a>
+        </div>
+        <div class="shine"></div>
+      </div>
+    </section>
+
+    <!-- Services Slider (merged & extended) -->
+    <section id="services" class="section">
+      <h2 class="float-fast">خدمات در منزل</h2>
+      <p class="muted">برای مرور کارت‌ها، بکشید یا از دکمه‌ها استفاده کنید.</p>
+      <div class="slider" id="servicesSlider">
+        <button class="nav-btn prev glass" aria-label="قبلی" id="prevBtn">❮</button>
+        <div class="slider-viewport">
+          <div class="slider-track" id="track"></div>
+        </div>
+        <button class="nav-btn next glass" aria-label="بعدی" id="nextBtn">❯</button>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </section>
+
+    <!-- Map -->
+    <section id="contact" class="section">
+      <h2>آدرس (ارومیه، خیابان مولوی — تقریبی)</h2>
+      <div class="map-wrap">
+        <div class="map-card glass wobble">
+          <div class="map-head">ارومیه • خیابان مولوی</div>
+          <iframe title="Urmia map" src="https://www.openstreetmap.org/export/embed.html?bbox=45.01,37.50,45.13,37.60&layer=mapnik&marker=37.552,45.076" style="width:100%; height:120px; border:0"></iframe>
+          <div class="map-actions">
+            <a class="btn" target="_blank" href="https://www.openstreetmap.org/?mlat=37.552&mlon=45.076#map=12/37.552/45.076">باز کردن نقشه</a>
+            <a class="btn" href="tel:09381742510">تماس</a>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="text-align:center; margin-top:8px">موقعیت تقریبی است؛ برای هماهنگی دقیق تماس بگیرید.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="container" style="padding:24px 0; border-top:1px solid var(--border)">
+    <div class="row" style="justify-content:space-between">
+      <div class="brand float-fast">
+        <img src="assets/logo.svg" alt="لوگوی هوم‌کر+" class="logo" />
+        <div class="brand-name">
+          <span class="b1">هوم</span><span class="b2">کر</span><span class="bplus">+</span>
+        </div>
+      </div>
+      <div class="muted">© <span id="year"></span> همهٔ حقوق محفوظ است.</div>
+    </div>
+  </footer>
+
+  <!-- Floating Call -->
+  <a class="float-call glass pulse" href="tel:09381742510" aria-label="تماس">
+    <svg class="icon wiggle" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v2a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.1 5.11 2 2 0 0 1 4.11 3h2a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L7.1 10.9a16 16 0 0 0 6 6l1.46-1.18a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    تماس
+  </a>
+
+  <!-- Bottom dock -->
+  <div class="dock">
+    <div class="dock-inner" id="dock">
+      <a class="btn-nav active" href="#home">خانه</a>
+      <a class="btn-nav" href="#services">خدمات</a>
+      <a class="btn-nav" href="#contact">آدرس</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
